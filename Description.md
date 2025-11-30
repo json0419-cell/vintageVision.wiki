@@ -1,6 +1,6 @@
 # Description
 
-## 📸 Commit History
+##  Commit History
 Below is a screenshot showing the commit history of the VintageVision repository:
 <img width="1866" height="819" alt="Screenshot 2025-11-30 110004" src="https://github.com/user-attachments/assets/821ed5a0-2c2d-4f8d-98f1-c5a57a7145a4" />
 <img width="1872" height="783" alt="Screenshot 2025-11-30 110030" src="https://github.com/user-attachments/assets/905a25f0-380b-45dc-b58c-150944466a3a" />
@@ -20,7 +20,26 @@ Below is a screenshot showing the commit history of the VintageVision repository
 
 
 
-## 🧩 Issue Board Screenshots (5 Over Time)
+##  Issue Board Screenshots (5 Over Time)
 
 These screenshots demonstrate the progress and development phases of the project.
+
+###  Early Planning Phase
+![Issue Board Phase 1] <img width="1784" height="703" alt="Screenshot 2025-11-30 122219" src="https://github.com/user-attachments/assets/5f343644-4622-4992-b6a7-f1ff0304cb2d" />
+
+
+###  API Integration Phase
+![Issue Board Phase 2] <img width="1800" height="723" alt="Screenshot 2025-11-30 122251" src="https://github.com/user-attachments/assets/754884cd-03ce-4a8c-a313-2413ee1f8212" />
+
+
+###  Frontend Development Phase
+![Issue Board Phase 3] <img width="1781" height="726" alt="Screenshot 2025-11-30 122535" src="https://github.com/user-attachments/assets/60a61ead-f394-4089-9316-e0bce92039ff" />
+
+
+###  AI Integration (Vision + Gemini)
+![Issue Board Phase 4] <img width="1797" height="720" alt="Screenshot 2025-11-30 122824" src="https://github.com/user-attachments/assets/595c861c-f23d-4ce8-9e99-eb21d6dc97b9" />
+
+
+###  Final Deployment & QA
+![Issue Board Phase 5] <img width="1797" height="720" alt="Screenshot 2025-11-30 122824" src="https://github.com/user-attachments/assets/2977c45d-7f17-4e76-816b-b7b4c39ba353" />
 
