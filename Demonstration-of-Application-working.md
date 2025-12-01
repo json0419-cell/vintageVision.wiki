@@ -52,6 +52,14 @@ Firestore Document Screenshot
 
 
 
+Here is the part where we used VISION API
+<img width="1886" height="788" alt="Screenshot 2025-12-01 114552" src="https://github.com/user-attachments/assets/7407a0a4-e812-4ae8-bba6-55e1df24b6f6" />
+
+
+Here is the part where we used GEMINI API
+
+
+
 
 
 
