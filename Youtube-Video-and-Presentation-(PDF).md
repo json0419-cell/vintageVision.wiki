@@ -2,7 +2,10 @@ Presentation Slides (PDF)
 
 The full project slide deck has been uploaded as a PDF.
 
+
+
 Download Presentation.pdf:
+https://github.com/json0419-cell/vintageVision/blob/main/docs/CS651_VintageVision.pdf
  
 
 
