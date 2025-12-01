@@ -56,7 +56,83 @@ Here is the part where we used VISION API
 <img width="1886" height="788" alt="Screenshot 2025-12-01 114552" src="https://github.com/user-attachments/assets/7407a0a4-e812-4ae8-bba6-55e1df24b6f6" />
 
 
-Here is the part where we used GEMINI API
+Here is the part where we used GOOGLE GEMINI API usage
+
+
+Below are the screenshots showing how the backend uses Google Gemini to analyze fashion elements. The Vision API results are processed and used to create a structured prompt for Gemini, which then returns detailed fashion analysis, style era identification, and recommendations.
+
+Gemini API Code – Prompt, Model, and Parsing
+
+
+Gemini Code (Part 1 – Preparing Labels & Objects)
+
+
+<img width="1187" height="628" alt="Screenshot 2025-12-01 115545" src="https://github.com/user-attachments/assets/eb64385e-8300-4a9b-b9f8-d38ae15e4416" />
+
+
+Gemini Code (Part 2 – Model Call & Prompt)
+
+
+<img width="1192" height="603" alt="Screenshot 2025-12-01 115603" src="https://github.com/user-attachments/assets/cb670d2a-f23f-4b99-965a-21eb7420e8e0" />
+
+
+
+Gemini Code (Part 3 – Parsing Response)
+
+
+<img width="1121" height="437" alt="Screenshot 2025-12-01 115619" src="https://github.com/user-attachments/assets/37a8d7e2-d56b-400e-b62f-382ad4239f3c" />
+
+
+
+How the App Uses Google Vision + Gemini AI
+
+The analysis in our application happens in two steps:
+
+1. Google Vision API:
+
+Vision looks at the uploaded image and detects:
+- Clothing items (coat, suit, shirt, pants, etc.)
+- Objects (person, clothing)
+- Colors
+- Any text in the image
+
+Vision basically tells the app *what is in the picture*.
+
+2. Google Gemini AI:
+
+After Vision finishes, the detected labels and objects are sent to
+Google Gemini. Gemini uses this information to:
+- Identify the fashion style/era
+- Describe key clothing elements
+- Analyze colors
+- Give styling recommendations
+- Produce a final written summary
+
+Gemini tells the app what the fashion means.
+
+Together, Vision provides the raw visual data, and Gemini provides the
+final fashion interpretation and recommendations.
+
+Below are the screenshots showing Vision’s extracted details and
+Gemini’s generated fashion analysis.
+
+
+
+
+Here is the vision API output
+
+
+
+
+Here is the Gemini API Output
+<img width="1896" height="885" alt="Screenshot 2025-12-01 112001" src="https://github.com/user-attachments/assets/2f83481e-1464-47d6-bab8-f33bc312910b" />
+
+
+
+Here is the Gemini API Output
+<img width="1896" height="902" alt="Screenshot 2025-12-01 112023" src="https://github.com/user-attachments/assets/52d7a13b-5a31-40fc-a7d0-5b1e8b0540eb" />
+
+
 
 
 
