@@ -17,8 +17,9 @@ Our team recorded a walkthrough of the VintageVision project, including:
 
 Watch the presentation (YouTube video):
 
-Additional Files
-The full presentation video (MP4) is also included in the repository:
+https://youtu.be/KldfDVw0EEA
 
 
-This ensures all materials required for the project submission are stored within the GitHub repository.
+
+Additional Files:
+The full presentation video (MP4) is also included in the repository. This ensures all materials required for the project submission are stored within the GitHub repository.
