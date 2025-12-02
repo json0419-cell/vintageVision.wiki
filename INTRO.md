@@ -12,7 +12,7 @@ VintageVision is an enterprise-grade Single Page Application (SPA) that uses Goo
 
 🏗️ Architecture
 
-Frontend:
+_**Frontend:**_
 
 Technology: HTML5, CSS3, JavaScript (ES6+), Bootstrap 5.3.2
 
@@ -22,8 +22,10 @@ Authentication: JWT-based authentication with localStorage
 
 Pages: Home, About, Contact, Sign In, Dashboard
 
-Backend:
 
+
+
+_**Backend:**_
 
 Technology: Node.js, Express.js
 
@@ -36,7 +38,9 @@ Logging: Winston logger with structured logging
 File Upload: Multer with memory storage
 
 
-Google Cloud Integration
+
+
+_**Google Cloud Integration**_
 
 Vision API: Image analysis and object detection
 
