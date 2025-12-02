@@ -1,5 +1,7 @@
 
 VintageVision - Enterprise AI Fashion Analysis Platform
+
+
 🎯 Project Overview
 VintageVision is an enterprise-grade Single Page Application (SPA) that uses Google Cloud's Computer Vision API and Gemini AI to analyze fashion images and provide style recommendations. The platform allows users to upload photos and receive detailed analysis of their fashion style, including era identification, color analysis, and modern style recommendations.
 
