@@ -100,5 +100,10 @@ user tracking.
 ![WhatsApp Image 2025-12-01 at 11 28 00 AM](https://github.com/user-attachments/assets/82515574-9a45-4868-b0d4-8951eef0ac9d)
 
 
+Analytics + Logging Full Report (PDF)
+
+The complete Analytics & Logging report is included as a PDF:
+[Analytics_and_Logging_Report_Complete.pdf](https://github.com/user-attachments/files/23885823/Analytics_and_Logging_Report_Complete.pdf)
+
 
 
