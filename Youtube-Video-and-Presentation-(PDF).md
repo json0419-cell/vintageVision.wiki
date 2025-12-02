@@ -17,7 +17,7 @@ Our team recorded a walkthrough of the VintageVision project, including:
 
 Watch the presentation (YouTube video):
 
-https://youtu.be/KldfDVw0EEA
+https://www.youtube.com/watch?v=uhtnhZW-Q0o
 
 
 
