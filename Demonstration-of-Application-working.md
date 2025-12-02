@@ -43,11 +43,7 @@ Here is the final result of the fashion analysis of the image given
 <img width="1896" height="885" alt="Screenshot 2025-12-01 112001" src="https://github.com/user-attachments/assets/fa580c37-cb61-469c-8dab-cc489c0c03ec" />
 <img width="1896" height="902" alt="Screenshot 2025-12-01 112023" src="https://github.com/user-attachments/assets/dd29e290-7bd2-4d77-b657-2200912a4f1f" />
 
-Firestore collection screenshot
 
-
-
-Firestore Document Screenshot
 
 
 
@@ -116,10 +112,6 @@ final fashion interpretation and recommendations.
 Below are the screenshots showing Vision’s extracted details and
 Gemini’s generated fashion analysis.
 
-
-
-
-Here is the vision API output
 
 
 
