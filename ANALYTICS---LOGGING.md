@@ -32,7 +32,8 @@ Example events tracked:
 
 Below is an example Analytics dashboard screenshot:
 
-![Analytics Screenshot](INSERT_LINK_HERE)
+![WhatsApp Image 2025-12-01 at 11 28 00 AM](https://github.com/user-attachments/assets/12b110f9-b2b6-48d6-ac2e-f14d6cc7d126)
+
 
  Google Analytics (Client + Server Tracking)
 
@@ -44,21 +45,21 @@ Server-side tracking (Node.js / backend)= Tracks Gemini API calls, Vision API ca
 
 ---
 
-1.1 — Active Users (Realtime Users)
+1.1 — Active Users: (Realtime Users)
 
 <img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/f6f4bdc1-8897-4ed6-9b34-22de6c4529e5" />
 
 
-1.1.a — Visualization
+1.1.a — Visualization:
 <img width="1819" height="802" alt="image" src="https://github.com/user-attachments/assets/633f78fe-9013-426b-a904-150194b6072c" />
 
 
-1.1.b — Interpretation
+1.1.b — Interpretation:
 Active Users shows how many people were actively using the app. Spikes
 occurred when friends and classmates tested the app, showing increased
 engagement during sharing times.
 
-1.1.c — Limitations
+1.1.c — Limitations:
 Realtime is only active users — not total users. Ad-blockers may reduce accuracy.
 
 ---
@@ -69,11 +70,11 @@ Realtime is only active users — not total users. Ad-blockers may reduce accura
 <img width="949" height="336" alt="image" src="https://github.com/user-attachments/assets/dda800d2-cc36-4c1d-846e-97b9af2ecfa6" />
 
 
-1.2.b — Interpretation
-This shows how long users stayed. Longer sessions happened during image uploads and reading AI results.
+1.2.b — Interpretation: 
+ This shows how long users stayed. Longer sessions happened during image uploads and reading AI results.
 
- 1.2.c — Limitations
-Single-page apps sometimes track session duration inaccurately.
+ 1.2.c — Limitations:
+ Single-page apps sometimes track session duration inaccurately.
 
 ---
 
@@ -83,12 +84,12 @@ Single-page apps sometimes track session duration inaccurately.
 <img width="1917" height="911" alt="image" src="https://github.com/user-attachments/assets/8884b07c-90d8-48a5-aa9e-fd132cae6f42" />
 
 
-1.3.b — Interpretation
-This shows how many uploads, Gemini calls, and Vision calls were made.
+1.3.b — Interpretation:
+ This shows how many uploads, Gemini calls, and Vision calls were made.
 Events increased during testing sessions.
 
-1.3.c — Limitations
-Duplicate events can occur due to reloads or API retries.
+1.3.c — Limitations:
+ Duplicate events can occur due to reloads or API retries.
 
 
 ## 2.1 — Frontend Logging (React.js)
